@@ -1,0 +1,239 @@
+doi,query_sources,decision,reason,category,domain,year
+10.1002/qre.70386,"S1,S2",Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1002/qre.70453,S2,Included,,Conformal,Batteries and other,2026
+10.1002/sta4.70052,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1002/sta4.70157,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1007/s00500-023-08322-6,S2,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1007/s00521-024-10605-4,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1007/s10479-026-07327-2,S3,Included,,Other UQ,Turbofan / aero-engine,2026
+10.1007/s10489-023-04777-0,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1007/s10845-026-03023-x,"S0,S1",Included,,Federated,Bearings / rotating machinery,2026
+10.1007/s11042-024-18251-7,"S1,S2",Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1007/s11222-025-10722-7,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1007/s11227-025-07619-7,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1007/s11581-026-07278-5,"S0,S1",Included,,Federated,Batteries and other,2026
+10.1007/s11760-026-05117-8,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1007/s12008-026-02667-6,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1007/s13042-025-02789-5,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1007/s40747-024-01773-w,S3,Included,,Other UQ,General,2025
+10.1007/s40974-024-00323-x,S1,Excluded,Venue not confidently established as high-quality,,,
+10.1016/j.aei.2023.102247,S2,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1016/j.aei.2024.102422,"S1,S2",Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1016/j.aei.2026.105115,"S0,S1",Included,,Federated,General,2026
+10.1016/j.apm.2025.115992,"S2,S3",Included,,Other UQ,General,2025
+10.1016/j.asoc.2025.114003,S2,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1016/j.chest.2025.07.4116,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.comcom.2026.108575,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.comnet.2024.110730,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.compeleceng.2025.110134,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1016/j.egyai.2026.100689,S1,Included,,Federated,Batteries and other,2026
+10.1016/j.engappai.2025.110059,"S0,S1",Included,,Federated,General,2025
+10.1016/j.engappai.2025.112114,S3,Included,,Other UQ,Bearings / rotating machinery,2025
+10.1016/j.engappai.2026.113853,S1,Included,,Federated,Bearings / rotating machinery,2026
+10.1016/j.eswa.2023.123087,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.future.2024.05.017,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.future.2025.107945,"S0,S1",Included,,Federated,Turbofan / aero-engine,2026
+10.1016/j.future.2026.108582,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.ifacol.2025.07.065,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.ifacol.2025.09.460,"S1,S2",Excluded,Conference/proceedings series,,,
+10.1016/j.ifacol.2025.11.909,"S0,S1",Excluded,Conference/proceedings series,,,
+10.1016/j.ijhydene.2023.08.098,S5,Excluded,"Off-topic, review without scope, or not prognostics",,,
+10.1016/j.inffus.2025.103555,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.ins.2022.10.113,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.ins.2023.119784,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.ins.2024.120475,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.jpdc.2024.104995,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.knosys.2026.115392,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.measurement.2023.112816,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1016/j.mfglet.2023.08.037,"S0,S1",Excluded,Venue not confidently established as high-quality,,,
+10.1016/j.neucom.2026.133182,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.patcog.2025.111674,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.patcog.2025.111758,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.ress.2023.109130,S0,Included,,Federated,General,2023
+10.1016/j.ress.2023.109511,"S1,S3",Included,,Federated,Turbofan / aero-engine,2023
+10.1016/j.ress.2025.111094,S1,Included,,Federated,General,2025
+10.1016/j.ress.2025.111833,S0,Included,,Federated,General,2026
+10.1016/j.ress.2025.112018,"S1,S2",Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1016/j.ress.2026.112221,S1,Included,,Federated,Bearings / rotating machinery,2026
+10.1016/j.ress.2026.112271,S1,Included,,Federated,General,2026
+10.1016/j.ress.2026.113634,S2,Included,,Conformal,General,2026
+10.1016/j.ress.2026.113639,"S0,S1",Included,,Federated,Bearings / rotating machinery,2026
+10.1016/j.rineng.2026.114014,S2,Included,,Conformal,Batteries and other,2026
+10.1016/j.sysarc.2026.104042,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1016/j.ymssp.2023.110688,"S0,S1",Included,,Federated,Bearings / rotating machinery,2023
+10.1016/j.ymssp.2026.114542,S2,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1021/acsaem.5c01927,"S0,S1",Included,,Federated,Batteries and other,2025
+10.1038/s41598-025-09155-z,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1038/s41598-026-55855-5,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1038/s41598-026-63783-7,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1038/s41598-026-75502-3,S2,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1038/s41598-026-78606-y,S0,Included,,Other UQ,Turbofan / aero-engine,2026
+10.1049/icp.2022.3084,S2,Excluded,Conference/proceedings series,,,
+10.1049/icp.2023.1677,S5,Excluded,Conference/proceedings series,,,
+10.1049/icp.2026.0494,S3,Excluded,Conference/proceedings series,,,
+10.1080/00401706.2024.2421763,"S1,S2",Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1080/00401706.2026.2722103,S5,Included,,Federated + conformal,General,2026
+10.1080/01621459.2025.2506198,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1080/02564602.2025.2590568,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1080/02664763.2025.2567988,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1080/10618600.2026.2703276,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1080/24725854.2026.2700357,S1,Included,,Federated,General,2026
+10.1088/1361-6501/ad0ad5,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1088/1361-6501/ad8946,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1088/1361-6501/ade552,S1,Included,,Federated,General,2025
+10.1088/1361-6501/ae2afc,S1,Included,,Federated,Bearings / rotating machinery,2025
+10.1088/1361-6501/ae58c6,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1088/1361-6501/aea17e,S1,Included,,Federated,General,2026
+10.1088/1742-6596/2405/1/012007,S2,Excluded,Conference/proceedings series,,,
+10.1088/1742-6596/2766/1/012125,S2,Excluded,Conference/proceedings series,,,
+10.1088/1742-6596/2853/1/012068,S3,Excluded,Conference/proceedings series,,,
+10.1088/3049-4761/ae8547,"S1,S2",Excluded,Venue not confidently established as high-quality,,,
+10.1093/comjnl/bxae086,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1093/jigpal/jzae023,S2,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1093/jrsssb/qkaf008,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1093/jssam/smae010,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1093/tse/tdaf062,"S1,S2",Excluded,"Off-topic, review without scope, or not prognostics",,,
+10.1097/01.cot.0000000000000229,S5,Excluded,"Off-topic, review without scope, or not prognostics",,,
+10.1098/rsta.2025.0074,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1098/rsta.2025.0075,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/access.2025.3629864,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/access.2026.3694778,S5,Included,,Conformal,Batteries and other,2026
+10.1109/access.2026.3745694,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1109/access.2026.3751338,S2,Included,,Conformal,Turbofan / aero-engine,2026
+10.1109/jas.2025.125843,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1109/jiot.2024.3456906,"S0,S1",Included,,Federated,Bearings / rotating machinery,2024
+10.1109/jiot.2024.3509222,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/jsen.2023.3261874,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1109/jsen.2023.3279365,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1109/jsen.2024.3435071,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1109/jsen.2025.3546498,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1109/jsen.2025.3613334,S1,Included,,Federated,Batteries and other,2025
+10.1109/jsen.2025.3628352,S3,Included,,Other UQ,Batteries and other,2026
+10.1109/jsen.2026.3723824,S2,Included,,Conformal,Batteries and other,2026
+10.1109/taes.2026.3743454,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1109/taffc.2025.3542023,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tase.2026.3749430,S1,Included,,Federated,General,2026
+10.1109/tbdata.2023.3237397,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tbdata.2025.3604177,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tcc.2025.3641757,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tce.2024.3450649,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tdsc.2023.3264697,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tdsc.2025.3577267,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tdsc.2026.3651776,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tdsc.2026.3744708,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tifs.2025.3624620,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tifs.2025.3643162,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tifs.2025.3650413,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tifs.2026.3683268,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tifs.2026.3707437,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tii.2021.3128164,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tii.2023.3240599,S5,Included,,Other UQ,General,2023
+10.1109/tii.2026.3719152,S3,Included,,Other UQ,Bearings / rotating machinery,2026
+10.1109/tim.2023.3264027,S1,Included,,Federated,Bearings / rotating machinery,2023
+10.1109/tim.2024.3476521,S1,Included,,Federated,Batteries and other,2024
+10.1109/tim.2025.3625335,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1109/tmech.2022.3195524,S1,Included,,Federated,General,2023
+10.1109/tmech.2023.3270901,S5,Included,,Other UQ,General,2024
+10.1109/tnnls.2024.3356512,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tnnls.2024.3383294,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tnnls.2026.3718132,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tnnls.2026.3735731,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tnse.2025.3545912,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tnse.2025.3622060,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tpami.2023.3272339,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tpds.2022.3167434,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tpds.2022.3205714,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tr.2023.3294939,"S1,S2",Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1109/tr.2024.3356816,S5,Excluded,"Off-topic, review without scope, or not prognostics",,,
+10.1109/tr.2026.3704392,S3,Included,,Other UQ,General,2026
+10.1109/tsmc.2024.3489879,S5,Excluded,"Off-topic, review without scope, or not prognostics",,,
+10.1109/tsp.2024.3514802,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tsp.2026.3673260,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tsusc.2024.3379440,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1109/tte.2026.3734462,"S2,S5",Included,,Conformal,Batteries and other,2026
+10.1142/s0218539325500068,S5,Excluded,"Off-topic, review without scope, or not prognostics",,,
+10.1142/s0218539326500257,S2,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.1142/s2010326326500048,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1145/3630099,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1145/3736575,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1155/er/7022062,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.11591/ijeecs.v41.i1.pp283-299,S3,Excluded,Venue not confidently established as high-quality,,,
+10.1177/10775463251409125,S5,Excluded,"Off-topic, review without scope, or not prognostics",,,
+10.1186/s13321-024-00870-9,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1214/23-aos2276,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1214/26-ejs2506,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1214/26-ejs2513,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.12677/aam.2025.143100,S2,Excluded,Venue not confidently established as high-quality,,,
+10.12913/22998624/202232,S5,Excluded,Venue not confidently established as high-quality,,,
+10.13005/bpj/3168,S5,Excluded,"Off-topic, review without scope, or not prognostics",,,
+10.1360/ssi-2025-0232,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1360/ssm-2024-0086,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1360/sst-2026-0015,"S0,S1",Excluded,Venue not confidently established as high-quality,,,
+10.1504/ijise.2023.128666,S2,Excluded,Venue not confidently established as high-quality,,,
+10.1561/2200000101,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.1609/aaai.v38i19.30173,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.1609/aaai.v39i16.33853,S5,Excluded,Conference/proceedings series,,,
+10.1609/aaai.v40i28.39558,S5,Excluded,Conference/proceedings series,,,
+10.1784/cm2025.2d5,S2,Excluded,Conference/proceedings series,,,
+10.18495/comengapp.v13i03.484,S3,Excluded,Venue not confidently established as high-quality,,,
+10.18495/comengapp.v13i3.484,S3,Excluded,Venue not confidently established as high-quality,,,
+10.18860/cauchy.v11i2.46436,S2,Excluded,Venue not confidently established as high-quality,,,
+10.20537/nd241218,S3,Excluded,Venue not confidently established as high-quality,,,
+10.21105/joss.05294,S2,Excluded,"Off-topic, review without scope, or not prognostics",,,
+10.22214/ijraset.2026.84520,S2,Excluded,Venue not confidently established as high-quality,,,
+10.2478/jaiscr-2025-0003,S3,Excluded,Venue not confidently established as high-quality,,,
+10.2507/ijsimm24-4-740,S3,Excluded,Venue not confidently established as high-quality,,,
+10.29313/bcss.v3i1.6134,S0,Excluded,Venue not confidently established as high-quality,,,
+10.30574/ijsra.2025.16.3.2704,S3,Excluded,Venue not confidently established as high-quality,,,
+10.31449/inf.v50i14.14144,S0,Excluded,Venue not confidently established as high-quality,,,
+10.32473/flairs.37.1.135514,S0,Excluded,Conference/proceedings series,,,
+10.32604/cmc.2024.050025,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.32614/rj-2026-024,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.33162/jar.2023.8.23.3.283,S5,Excluded,Venue not confidently established as high-quality,,,
+10.3390/a19080663,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.3390/aerospace10050474,S0,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.3390/aerospace10080715,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.3390/aerospace13110986,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.3390/ai7050150,S1,Excluded,Venue not confidently established as high-quality,,,
+10.3390/app16062784,"S0,S1",Included,,Federated,General,2026
+10.3390/electronics12214463,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.3390/en16073096,"S1,S2",Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.3390/info16070542,S2,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.3390/s24030824,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.3390/s25051313,S5,Excluded,"Off-topic, review without scope, or not prognostics",,,
+10.3390/s26072249,S2,Included,,Conformal,Turbofan / aero-engine,2026
+10.33969/j-nana.2025.050203,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.36001/ijphm.2022.v13i2.3284,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.36001/ijphm.2023.v14i2.3417,S2,Included,,Conformal,General,2023
+10.36001/ijphm.2024.v15i1.3789,S2,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.36001/ijphm.2024.v15i2.3821,"S0,S1",Included,,Federated,General,2024
+10.36001/ijphm.2024.v15i2.4063,S5,Excluded,"Off-topic, review without scope, or not prognostics",,,
+10.36001/ijphm.2026.v17i1.4733,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.36001/phmap.2023.v4i1.3611,S2,Excluded,Conference/proceedings series,,,
+10.36001/phmap.2023.v4i1.3656,"S1,S2",Excluded,Conference/proceedings series,,,
+10.36001/phmap.2025.v5i1.4554,"S1,S2",Excluded,Conference/proceedings series,,,
+10.36001/phmconf.2024.v16i1.4071,"S1,S2",Excluded,Conference/proceedings series,,,
+10.36001/phmconf.2024.v16i1.4178,S3,Excluded,Conference/proceedings series,,,
+10.36001/phmconf.2025.v17i1.4425,S5,Excluded,Conference/proceedings series,,,
+10.36001/phmconf.2026.v18i1.5103,S2,Excluded,Conference/proceedings series,,,
+10.36001/phme.2024.v8i1.4019,"S1,S2",Excluded,Conference/proceedings series,,,
+10.36001/phme.2024.v8i1.4083,S5,Excluded,Conference/proceedings series,,,
+10.36001/phme.2026.v9i1.4866,"S0,S1",Excluded,Conference/proceedings series,,,
+10.36001/phme.2026.v9i1.4902,"S2,S3",Excluded,Conference/proceedings series,,,
+10.36001/phme.2026.v9i1.4903,S3,Excluded,Conference/proceedings series,,,
+10.36001/phme.2026.v9i1.4996,S5,Excluded,Conference/proceedings series,,,
+10.37648/ijrst.v15i04.001,"S1,S2,S3",Excluded,Venue not confidently established as high-quality,,,
+10.47191/etj/v11i11.13,S0,Excluded,Venue not confidently established as high-quality,,,
+10.47738/ijrm.v3i2.51,S3,Excluded,Venue not confidently established as high-quality,,,
+10.52783/cana.v32.6507,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.54097/6jamgy43,S4,Excluded,Generic method; no prognostic application (context only),,,
+10.55248/gengpi.6.0525.18114,S0,Excluded,Venue not confidently established as high-quality,,,
+10.55529/jaimlnn.62.106.119,S2,Excluded,Venue not confidently established as high-quality,,,
+10.55592/cilamce2025.v5i.14273,"S1,S2",Excluded,Conference/proceedings series,,,
+10.5705/ss.202025.0156,S5,Excluded,Generic method; no prognostic application (context only),,,
+10.5762/kais.2025.26.9.462,S2,Excluded,Venue not confidently established as high-quality,,,
+10.61401/rmaps.v4i1.760,S2,Excluded,Venue not confidently established as high-quality,,,
+10.62020/svet.str.as20230046,"S1,S2",Excluded,Venue not confidently established as high-quality,,,
+10.7232/iems.2026.25.2.345,"S0,S1",Excluded,Venue not confidently established as high-quality,,,
+10.7717/peerj-cs.3438,S3,Excluded,"RUL point prediction; no federated, conformal or uncertainty focus",,,
+10.36001/ijphm.2026.v17i1.4724,supplementary web search,Included,,Conformal,Turbofan / aero-engine,2026
